@@ -1,0 +1,259 @@
+{
+  "Main site · GJUST Home": {
+    "status": "up",
+    "since": "2026-12-19 14:32:05",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:05",
+    "last_response_ms": 2577,
+    "last_status_code": 200,
+    "url": "https://www.gjust.ac.in/"
+  },
+  "Main site · GJUST Home (no www)": {
+    "status": "up",
+    "since": "2026-12-19 14:32:05",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:05",
+    "last_response_ms": 3008,
+    "last_status_code": 200,
+    "url": "https://gjust.ac.in/"
+  },
+  "Results · Online DMC / Result portal": {
+    "status": "down",
+    "since": "2026-12-19 14:32:05",
+    "last_alert": "2026-12-19 14:32:05",
+    "cause": "SSL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
+    "last_check": "2026-12-19 14:32:05",
+    "last_response_ms": 752,
+    "last_status_code": "",
+    "url": "https://dmc.gjuonline.ac.in/regresult/res.php"
+  },
+  "Results · Result Web App (gjuonline)": {
+    "status": "down",
+    "since": "2026-12-19 14:32:05",
+    "last_alert": "2026-12-19 14:32:05",
+    "cause": "SSL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
+    "last_check": "2026-12-19 14:32:05",
+    "last_response_ms": 752,
+    "last_status_code": "",
+    "url": "https://web.gjuonline.ac.in/webapp/"
+  },
+  "Results · DMC for Candidates page": {
+    "status": "down",
+    "since": "2026-12-19 14:32:05",
+    "last_alert": "2026-12-19 14:32:05",
+    "cause": "HTTP 404 Not Found",
+    "last_check": "2026-12-19 14:32:05",
+    "last_response_ms": 2479,
+    "last_status_code": 404,
+    "url": "https://gjust.ac.in/Page/Index_GetResult/DMC_for_Candidates_Results/617"
+  },
+  "Results · Entrance Results page": {
+    "status": "up",
+    "since": "2026-12-19 14:32:05",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:05",
+    "last_response_ms": 4611,
+    "last_status_code": 200,
+    "url": "https://gjust.ac.in/Page/Index_EntranceResult/Entrance_Results/620"
+  },
+  "Admission · Admission 2026-27": {
+    "status": "up",
+    "since": "2026-12-19 14:32:05",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:05",
+    "last_response_ms": 2868,
+    "last_status_code": 200,
+    "url": "https://gjust.ac.in/Page/Index_ProgramAdmission/Admission-2026-27/3469"
+  },
+  "Admission · Ph.D Admission Summer 2026-27": {
+    "status": "up",
+    "since": "2026-12-19 14:32:05",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:05",
+    "last_response_ms": 4642,
+    "last_status_code": 200,
+    "url": "https://gjust.ac.in/Page/Index_Admission/Ph_D_Admission_Summer_Term_2026-27/3475"
+  },
+  "Exams · Examination Forms": {
+    "status": "up",
+    "since": "2026-12-19 14:32:05",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:05",
+    "last_response_ms": 4630,
+    "last_status_code": 200,
+    "url": "https://gjust.ac.in/Page/Index_2/Examination_Forms/852"
+  },
+  "Exams · Reappear Exam Forms": {
+    "status": "up",
+    "since": "2026-12-19 14:32:05",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:05",
+    "last_response_ms": 4549,
+    "last_status_code": 200,
+    "url": "https://gjust.ac.in/Page/Index_2_cat/Apply_Reappear_Examination_Forms/628"
+  },
+  "Exams · Examination Notices": {
+    "status": "up",
+    "since": "2026-12-19 14:32:08",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:08",
+    "last_response_ms": 4302,
+    "last_status_code": 200,
+    "url": "https://gjust.ac.in/Page/Index_ExaminationNotification/Examination_Notices/397"
+  },
+  "Exams · Datesheet": {
+    "status": "up",
+    "since": "2026-12-19 14:32:08",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:08",
+    "last_response_ms": 2610,
+    "last_status_code": 200,
+    "url": "https://gjust.ac.in/Page/Index_3s/Datesheet/614"
+  },
+  "Exams · Revaluation Form": {
+    "status": "up",
+    "since": "2026-12-19 14:32:08",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:08",
+    "last_response_ms": 3577,
+    "last_status_code": 200,
+    "url": "https://gjust.ac.in/Page/Index_2_cat/Revaluation_Form/616"
+  },
+  "Fees · Fees / Dues": {
+    "status": "up",
+    "since": "2026-12-19 14:32:10",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:10",
+    "last_response_ms": 3562,
+    "last_status_code": 200,
+    "url": "https://gjust.ac.in/Page/Index_2_cat/Fees_Dues/626"
+  },
+  "Colleges · College Login Portal": {
+    "status": "up",
+    "since": "2026-12-19 14:32:10",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:10",
+    "last_response_ms": 3803,
+    "last_status_code": 200,
+    "url": "https://gjust.ac.in/Page/Index_2_cat/College_Login_Portal/3220"
+  },
+  "Distance (CDOE) · CDOE Home": {
+    "status": "up",
+    "since": "2026-12-19 14:32:10",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:10",
+    "last_response_ms": 6008,
+    "last_status_code": 200,
+    "url": "https://www.ddegjust.ac.in/"
+  },
+  "Distance (CDOE) · CDOE Student Login": {
+    "status": "up",
+    "since": "2026-12-19 14:32:10",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:10",
+    "last_response_ms": 1751,
+    "last_status_code": 200,
+    "url": "https://www.ddegjust.ac.in/old/gjudde/_S/login.php"
+  },
+  "Distance (CDOE) · CDOE Staff Login": {
+    "status": "up",
+    "since": "2026-12-19 14:32:11",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:11",
+    "last_response_ms": 1262,
+    "last_status_code": 200,
+    "url": "https://www.ddegjust.ac.in/old/gjudde/logina.php"
+  },
+  "Distance (CDOE) · CDOE Study Centre Login": {
+    "status": "up",
+    "since": "2026-12-19 14:32:12",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:12",
+    "last_response_ms": 2596,
+    "last_status_code": 200,
+    "url": "https://ddegjust.ac.in/old/gjudde/_19/login.php"
+  },
+  "Distance (CDOE) · CDOE Reappear Form": {
+    "status": "up",
+    "since": "2026-12-19 14:32:12",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:12",
+    "last_response_ms": 2407,
+    "last_status_code": 200,
+    "url": "https://ddegjust.ac.in/old/student/index.php"
+  },
+  "Distance (CDOE) · CDOE Results page": {
+    "status": "up",
+    "since": "2026-12-19 14:32:12",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:12",
+    "last_response_ms": 2975,
+    "last_status_code": 200,
+    "url": "https://ddegjust.ac.in/Page/Index_ResultNotification/Result/923"
+  },
+  "Distance (CDOE) · CDOE Online DMC (new)": {
+    "status": "down",
+    "since": "2026-12-19 14:32:12",
+    "last_alert": "2026-12-19 14:32:12",
+    "cause": "HTTP 500 Internal Server Error",
+    "last_check": "2026-12-19 14:32:12",
+    "last_response_ms": 1275,
+    "last_status_code": 500,
+    "url": "https://ddegjust.ac.in/old/dmc-portal/index.php"
+  },
+  "Distance (CDOE) · CDOE Online DMC (old)": {
+    "status": "up",
+    "since": "2026-12-19 14:32:13",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:13",
+    "last_response_ms": 1734,
+    "last_status_code": 200,
+    "url": "https://ddegjust.ac.in/old/dmc/dderesult/dder1.php"
+  },
+  "Distance (CDOE) · CDOE LMS (online courses)": {
+    "status": "up",
+    "since": "2026-12-19 14:32:14",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:14",
+    "last_response_ms": 2183,
+    "last_status_code": 200,
+    "url": "https://lms.ddegjust.ac.in/"
+  },
+  "Distance (CDOE) · HKCL Skill Courses": {
+    "status": "up",
+    "since": "2026-12-19 14:32:14",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:14",
+    "last_response_ms": 725,
+    "last_status_code": 200,
+    "url": "https://gjuskillcourses.hkcl.in/"
+  },
+  "Other portals · Training & Placement Cell": {
+    "status": "down",
+    "since": "2026-12-19 14:32:14",
+    "last_alert": "2026-12-19 14:32:14",
+    "cause": "SSL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
+    "last_check": "2026-12-19 14:32:14",
+    "last_response_ms": 1227,
+    "last_status_code": "",
+    "url": "http://tpc.gjuonline.ac.in/tpc/"
+  },
+  "Other portals · Digital University": {
+    "status": "up",
+    "since": "2026-12-19 14:32:15",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:15",
+    "last_response_ms": 1227,
+    "last_status_code": 200,
+    "url": "https://gjust.digitaluniversity.ac/"
+  },
+  "Other portals · E-Flipbook": {
+    "status": "up",
+    "since": "2026-12-19 14:32:15",
+    "last_alert": "",
+    "last_check": "2026-12-19 14:32:15",
+    "last_response_ms": 1464,
+    "last_status_code": 200,
+    "url": "https://e-flipbookgjust.com/"
+  }
+}
