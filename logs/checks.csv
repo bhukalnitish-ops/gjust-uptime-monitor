@@ -111,3 +111,31 @@ time_ist,site,url,ok,status_code,response_ms,error
 2026-12-20 03:33:12,Other portals · Training & Placement Cell,http://tpc.gjuonline.ac.in/tpc/,no,,1054,SSL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 2026-12-20 03:33:13,Other portals · Digital University,https://gjust.digitaluniversity.ac/,yes,200,1235,
 2026-12-20 03:33:13,Other portals · E-Flipbook,https://e-flipbookgjust.com/,yes,200,1190,
+2026-12-20 06:22:15,Main site · GJUST Home,https://www.gjust.ac.in/,yes,200,2511,
+2026-12-20 06:22:15,Main site · GJUST Home (no www),https://gjust.ac.in/,yes,200,2477,
+2026-12-20 06:22:15,Results · Online DMC / Result portal,https://dmc.gjuonline.ac.in/regresult/res.php,no,,727,SSL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+2026-12-20 06:22:15,Results · Result Web App (gjuonline),https://web.gjuonline.ac.in/webapp/,no,,741,SSL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+2026-12-20 06:22:15,Results · DMC for Candidates page,https://gjust.ac.in/Page/Index_GetResult/DMC_for_Candidates_Results/617,no,404,2123,HTTP 404 Not Found
+2026-12-20 06:22:15,Results · Entrance Results page,https://gjust.ac.in/Page/Index_EntranceResult/Entrance_Results/620,yes,200,3413,
+2026-12-20 06:22:15,Admission · Admission 2026-27,https://gjust.ac.in/Page/Index_ProgramAdmission/Admission-2026-27/3469,yes,200,2445,
+2026-12-20 06:22:15,Admission · Ph.D Admission Summer 2026-27,https://gjust.ac.in/Page/Index_Admission/Ph_D_Admission_Summer_Term_2026-27/3475,yes,200,3508,
+2026-12-20 06:22:15,Exams · Examination Forms,https://gjust.ac.in/Page/Index_2/Examination_Forms/852,yes,200,3488,
+2026-12-20 06:22:15,Exams · Reappear Exam Forms,https://gjust.ac.in/Page/Index_2_cat/Apply_Reappear_Examination_Forms/628,yes,200,3544,
+2026-12-20 06:22:18,Exams · Examination Notices,https://gjust.ac.in/Page/Index_ExaminationNotification/Examination_Notices/397,yes,200,3570,
+2026-12-20 06:22:18,Exams · Datesheet,https://gjust.ac.in/Page/Index_3s/Datesheet/614,yes,200,2242,
+2026-12-20 06:22:18,Exams · Revaluation Form,https://gjust.ac.in/Page/Index_2_cat/Revaluation_Form/616,yes,200,3136,
+2026-12-20 06:22:18,Fees · Fees / Dues,https://gjust.ac.in/Page/Index_2_cat/Fees_Dues/626,yes,200,3417,
+2026-12-20 06:22:19,Colleges · College Login Portal,https://gjust.ac.in/Page/Index_2_cat/College_Login_Portal/3220,yes,200,3382,
+2026-12-20 06:22:19,Distance (CDOE) · CDOE Home,https://www.ddegjust.ac.in/,yes,200,4001,
+2026-12-20 06:22:19,Distance (CDOE) · CDOE Student Login,https://www.ddegjust.ac.in/old/gjudde/_S/login.php,yes,200,1428,
+2026-12-20 06:22:20,Distance (CDOE) · CDOE Staff Login,https://www.ddegjust.ac.in/old/gjudde/logina.php,yes,200,1289,
+2026-12-20 06:22:20,Distance (CDOE) · CDOE Study Centre Login,https://ddegjust.ac.in/old/gjudde/_19/login.php,yes,200,1204,
+2026-12-20 06:22:21,Distance (CDOE) · CDOE Reappear Form,https://ddegjust.ac.in/old/student/index.php,yes,200,1660,
+2026-12-20 06:22:21,Distance (CDOE) · CDOE Results page,https://ddegjust.ac.in/Page/Index_ResultNotification/Result/923,yes,200,1825,
+2026-12-20 06:22:21,Distance (CDOE) · CDOE Online DMC (new),https://ddegjust.ac.in/old/dmc-portal/index.php,no,500,1235,HTTP 500 Internal Server Error
+2026-12-20 06:22:21,Distance (CDOE) · CDOE Online DMC (old),https://ddegjust.ac.in/old/dmc/dderesult/dder1.php,yes,200,1672,
+2026-12-20 06:22:22,Distance (CDOE) · CDOE LMS (online courses),https://lms.ddegjust.ac.in/,yes,200,1282,
+2026-12-20 06:22:22,Distance (CDOE) · HKCL Skill Courses,https://gjuskillcourses.hkcl.in/,yes,200,697,
+2026-12-20 06:22:22,Other portals · Training & Placement Cell,http://tpc.gjuonline.ac.in/tpc/,no,,1388,SSL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
+2026-12-20 06:22:23,Other portals · Digital University,https://gjust.digitaluniversity.ac/,yes,200,1266,
+2026-12-20 06:22:23,Other portals · E-Flipbook,https://e-flipbookgjust.com/,yes,200,1537,
